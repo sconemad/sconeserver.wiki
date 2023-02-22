@@ -46,11 +46,14 @@ In addition to the standard module interface, it also has the following:
 
 ## Properties
 
-Name	Type	Description
-idle_timeout	Int	The connection idle timeout in seconds
-hosts	[HostMapper](https://www.sconemad.com/sconeserver/modules/http/HostMapper/) object	The Host Mapper
-realms	[AuthRealmManager](https://www.sconemad.com/sconeserver/modules/http/AuthRealmManager/) object	The Authorization Realm Manager
-sessions	[SessionManager](https://www.sconemad.com/sconeserver/modules/http/SessionManager/) object	The Session Manager
+
+
+Name | Type | Description
+-- | -- | --
+idle_timeout | Int | The connection idle timeout in seconds
+hosts | HostMapper object | The Host Mapper
+realms | AuthRealmManager object | The Authorization Realm Manager
+sessions | SessionManager object | The Session Manager
 
 ## Methods
 ### set_idle_timeout ( timeout : Int )
